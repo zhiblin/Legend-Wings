@@ -9,7 +9,7 @@
 import Foundation
 import SpriteKit
 
-
+@MainActor
 class MainScene:SKScene, SKPhysicsContactDelegate{
     
     deinit{

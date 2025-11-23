@@ -9,6 +9,7 @@
 import Foundation
 import SpriteKit
 
+@MainActor
 class CharacterMenuScene:SKScene{
     
     deinit{

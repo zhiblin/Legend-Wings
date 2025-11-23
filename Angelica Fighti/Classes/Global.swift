@@ -754,4 +754,5 @@ class Global {
     
 }
 
+@MainActor
 let global:Global = Global.sharedInstance // Using this Singleton to access all textures

@@ -9,8 +9,10 @@
 import UIKit
 import SpriteKit
 
+@MainActor
 let screenSize: CGRect = UIScreen.main.bounds
 
+@MainActor
 class ViewController: UIViewController {
     
     enum LoadStatus{

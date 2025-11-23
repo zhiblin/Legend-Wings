@@ -9,6 +9,7 @@
 import Foundation
 import SpriteKit
 
+@MainActor
 class EndGame: SKScene {
     deinit{
         print ("ENDGAME CLEANED")
